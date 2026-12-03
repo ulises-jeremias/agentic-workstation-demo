@@ -1,3 +1,12 @@
+> [!WARNING]
+> **This repository has been archived.**
+>
+> `agentic-workstation` and its companion demo have been superseded and integrated directly into:
+> - **[`ulises-jeremias/dotfiles`](https://github.com/ulises-jeremias/dotfiles)** — machine provisioning and workstation setup.
+> - **[`ulises-jeremias/agent-toolkit`](https://github.com/ulises-jeremias/agent-toolkit)** — portable AI skills, agents, MCP templates, loops, and CLI workflows.
+>
+> Please visit those repositories for the current ecosystem and examples.
+
 # agentic-workstation-demo
 
 [![Discord](https://img.shields.io/discord/1527933660764831825?label=Discord&logo=discord&logoColor=white)](https://discord.gg/bR5VyATgka)
